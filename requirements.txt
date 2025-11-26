@@ -1,0 +1,13 @@
+faster-whisper
+asyncio
+pyvts
+google-genai
+sounddevice
+soundfile
+numpy
+vlc
+pyaudio
+vosk
+faster-whisper
+dotenv
+importlib-metadata
