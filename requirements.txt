@@ -11,3 +11,4 @@ vosk
 faster-whisper
 dotenv
 importlib-metadata
+flask
